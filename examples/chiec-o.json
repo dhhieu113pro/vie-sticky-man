@@ -1,0 +1,33 @@
+{
+  "title": "Chiếc ô thứ hai",
+  "designs": {
+    "Nam": "hoc-sinh",
+    "Tuấn": "ban-di-mua"
+  },
+  "voices": {
+    "Kể chuyện": "Thiện Minh",
+    "Nam": "Hải Đăng",
+    "Tuấn": "Quốc Tuấn"
+  },
+  "scenes": [
+    {
+      "setting": "Trạm xe buýt",
+      "theme": "rain",
+      "cast": ["Nam", "Tuấn"],
+      "lines": [
+        {"speaker": "Kể chuyện", "text": "Mưa xuống ngay lúc hai bạn tan học."},
+        {"speaker": "Nam", "text": "Tớ quên mang ô rồi."},
+        {"speaker": "Tuấn", "text": "Đi chung nhé. Tớ mang ô rộng lắm!"}
+      ]
+    },
+    {
+      "setting": "Quán trà",
+      "theme": "warm",
+      "cast": ["Nam", "Tuấn"],
+      "lines": [
+        {"speaker": "Nam", "text": "Vậy tớ mời cậu một cốc trà nóng."},
+        {"speaker": "Tuấn", "text": "Được. Nhưng lần sau nhớ mang ô nhé!"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+imageio-ffmpeg==0.8.2
+Pillow==13.0.0
+soundfile==0.14.0
+vieneu==3.8.7
+tokenizers==0.22.2
+huggingface-hub==1.33.0
+numpy
+scipy
+playwright==1.66.1
+faster-whisper==1.2.1
